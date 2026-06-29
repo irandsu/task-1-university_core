@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_uni_academic_level_tree" model="ir.ui.view">
+        <field name="name">uni.academic.level.tree</field>
+        <field name="model">uni.academic.level</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="sequence"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_uni_academic_level" model="ir.actions.act_window">
+        <field name="name">Academic Levels</field>
+        <field name="res_model">uni.academic.level</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem id="menu_uni_academic_level" name="Academic Levels" parent="menu_university_config" action="action_uni_academic_level"/>
+</odoo>

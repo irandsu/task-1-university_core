@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_uni_college,uni.college,model_uni_college,base.group_user,1,1,1,1
+access_uni_department,uni.department,model_uni_department,base.group_user,1,1,1,1
+access_uni_academic_level,uni.academic_level,model_uni_academic_level,base.group_user,1,1,1,1
+
+
+
+

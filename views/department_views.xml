@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_uni_department_tree" model="ir.ui.view">
+        <field name="name">uni.department.tree</field>
+        <field name="model">uni.department</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="college_id"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_uni_department" model="ir.actions.act_window">
+        <field name="name">Departments</field>
+        <field name="res_model">uni.department</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem id="menu_uni_department" name="Departments" parent="menu_university_config" action="action_uni_department"/>
+</odoo>
